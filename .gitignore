@@ -31,6 +31,23 @@ brainstorming*.txt
 docs/superpowers/
 .npm-cache/
 
+# Generated code
 /src/generated/prisma
+lib/generated/prisma/
 .prisma/
+
+# Database
+dev.db
+prisma/dev.db
+
+# Environment variables
 .env
+.env.*
+!.env.example
+
+# Next.js
+.next/
+
+# IDEs and Agents
+.claude/
+.windsurf/
